@@ -6,17 +6,25 @@ concrete barriers, surrounding forest, F1 cars, sky/sun, and hero renders.
 
 ## Install
 
-The skill lives in this repo and is exposed to Claude Code via a symlink:
+Clone the repo anywhere you keep your code, then run the setup script for your platform:
 
-```
-~/.claude/skills/track-3d -> ~/repos/track-3d
-```
-
-Recreate the symlink if it ever breaks:
-
+**Linux / macOS / Git Bash:**
 ```bash
-ln -s ~/repos/track-3d ~/.claude/skills/track-3d
+gh repo clone Kronbii/track-3d
+cd track-3d
+./setup.sh
 ```
+
+**Windows (PowerShell):**
+```powershell
+gh repo clone Kronbii/track-3d
+cd track-3d
+.\setup.ps1
+```
+
+The setup creates a symlink at `~/.claude/skills/track-3d` pointing to this repo (junction fallback on Windows if symlinks aren't allowed). Restart Claude Code to pick up the skill.
+
+To update, just `git pull` — Claude reads through the link, so changes are picked up live.
 
 ## Invoke
 
