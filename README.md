@@ -59,3 +59,7 @@ The intent is to refine this skill over time:
 - Blender with the Blender MCP connected to Claude Code (port 9876 by default)
 - `pdftoppm` for PDF input
 - `python3` with `numpy`, `Pillow`, `opencv-python` (incl. `cv2.ximgproc`)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
